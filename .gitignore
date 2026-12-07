@@ -60,3 +60,6 @@ htmlcov/
 # ── Type-checking ─────────────────────────────────────────────────────────────
 .mypy_cache/
 .pytype/
+
+# Claude Code 本機設定（會記下含 secret 的指令）
+.claude/settings.local.json
